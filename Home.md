@@ -16,7 +16,7 @@ This is a high level outline of the strategy. There
 
 This document is a collection of thoughts, notes, unsolved questions,
 The WIP (still very early, probably don't try to run it yet) is at
-https://github.com/richardstephens/bors-ng/tree/multi-bors
+https://github.com/richardstephens/bors-ng
 
 Long term, it's unclear if this should be an entirely separate fork of
 bors, or if it should be merged upstream. Once I have things working
