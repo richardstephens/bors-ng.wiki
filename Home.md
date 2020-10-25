@@ -46,3 +46,4 @@ Unsolved questions:
 What is the purpose of the `staging.tmp` branch?
 * Is it just to check that the branch can be merged without conflicts
 or is there another purpose?
+
